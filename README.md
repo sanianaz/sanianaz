@@ -59,18 +59,20 @@ I'm passionate about transforming data into meaningful insights, building data-d
 
 ---
 
-## 📂 Portfolio Projects — Learning Roadmap
+## 🚀 Portfolio Development Roadmap
 
-| Project | Technologies |
-|---|---|
-| 📊 Sales Data Analysis | Python, SQL |
-| 📈 Business Intelligence Dashboard | Power BI |
-| ❄️ Cloud Data Warehouse | Snowflake, SQL |
-| 🔄 Data Transformation Pipeline | dbt, Snowflake |
-| ☁️ Cloud Data Engineering | Azure, Python |
-| 🔥 Big Data Analytics | Databricks, Python, SQL |
-| 💼 Business Requirements Analysis | Business Analysis |
-| 🚀 Agile Project Management | Scrum, Agile |
+Currently building practical projects to strengthen my skills in Data Engineering, Data Analytics, Business Intelligence and Agile methodologies.
+
+| Project | Technologies | Status |
+|---|---|---|
+| 📊 Retail Sales Data Analysis | MySQL, SQL | 🟡 In Progress |
+| 📈 Business Intelligence Dashboard | Power BI | 📅 Planned |
+| ❄️ Cloud Data Warehouse | Snowflake, SQL | 📅 Planned |
+| 🔄 Data Transformation Pipeline | dbt, Snowflake | 📅 Planned |
+| ☁️ Cloud Data Engineering | Azure, Python | 📅 Planned |
+| 🔥 Big Data Analytics | Databricks, Python, SQL | 📅 Planned |
+| 💼 Business Requirements Analysis | Business Analysis | 📅 Planned |
+| 🚀 Agile Project Management | Scrum, Agile | 📅 Planned |
 
 *More projects coming soon!*
 
