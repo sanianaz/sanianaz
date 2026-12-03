@@ -59,7 +59,7 @@ I'm passionate about transforming data into meaningful insights, building data-d
 
 ---
 
-## 📂 Featured Projects
+## 📂 Portfolio Projects — Learning Roadmap
 
 | Project | Technologies |
 |---|---|
