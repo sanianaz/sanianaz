@@ -61,19 +61,19 @@ I'm passionate about transforming data into meaningful insights, building data-d
 
 ## 🚀 Portfolio Development Roadmap
 
-Currently building practical projects to strengthen my skills in Data Engineering, Data Analytics, Business Intelligence and Agile methodologies.
+Building practical, end-to-end projects in Data Engineering, Data Analytics, Business Intelligence and Agile methodologies.
 
 | Project | Technologies | Status |
 |---|---|---|
+| ☁️ [Azure Databricks Customer Pipeline](https://github.com/sanianaz/azure-databricks-customer-pipeline) | Azure, Databricks, Python, PySpark | 🟢 Local pipeline implemented — cloud integration planned |
 | 📊 Retail Sales Data Analysis | MySQL, SQL | 🟡 In Progress |
-| 📈 Business Intelligence Dashboard | Power BI | 📅 Planned |
+| 📈 Business Intelligence Dashboard | Power BI, MySQL | 🟡 Planned |
 | ❄️ Cloud Data Warehouse | Snowflake, SQL | 📅 Planned |
 | 🔄 Data Transformation Pipeline | dbt, Snowflake | 📅 Planned |
-| ☁️ Cloud Data Engineering | Azure, Python | 📅 Planned |
-| 🔥 Big Data Analytics | Databricks, Python, SQL | 📅 Planned |
-| 💼 Business Requirements Analysis | Business Analysis | 📅 Planned |
+| 💼 Business Requirements Analysis | Business Analysis, Process Modelling | 📅 Planned |
 | 🚀 Agile Project Management | Scrum, Agile | 📅 Planned |
 
+*Continuously developing my technical and analytical skills through hands-on projects and professional learning.*
 *More projects coming soon!*
 
 ---
