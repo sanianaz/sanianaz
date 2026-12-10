@@ -66,7 +66,7 @@ Building practical, end-to-end projects in Data Engineering, Data Analytics, Bus
 | Project | Technologies | Status |
 |---|---|---|
 | ☁️ [Azure Databricks Customer Pipeline](https://github.com/sanianaz/azure-databricks-customer-pipeline) | Azure, Databricks, Python, PySpark | 🟢 Local pipeline implemented — cloud integration planned |
-| 📊 Retail Sales Data Analysis | MySQL, SQL | 🟡 In Progress |
+| 📊 [Retail Sales Data Analysis](https://github.com/sanianaz/retail-sales-sql-powerbi) | MySQL, SQL, Power BI | 🟡 In Progress |
 | 📈 Business Intelligence Dashboard | Power BI, MySQL | 🟡 Planned |
 | ❄️ Cloud Data Warehouse | Snowflake, SQL | 📅 Planned |
 | 🔄 Data Transformation Pipeline | dbt, Snowflake | 📅 Planned |
