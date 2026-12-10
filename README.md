@@ -1,114 +1,29 @@
-# 👋 Hi, I'm Sania!
+# Retail Sales Analysis | SQL & Power BI
 
-### 📊 Data Analyst | Data Engineer | Business Analyst | Aspiring Scrum Master
+## Overview
+This is a personal learning project using a synthetic retail dataset to practise SQL and build a Power BI dashboard. The aim is to understand sales performance, customer activity and profitability.
 
-I'm passionate about transforming data into meaningful insights, building data-driven solutions, understanding business requirements, and helping teams deliver value.
+## Dataset
+500 simulated single-product transactions, January–June 2026, four Swedish cities. Prices and costs are in SEK. Each row represents one transaction. No real customer information is used.
 
----
+## Tools
+MySQL 8+, Power BI Desktop, CSV.
 
-## 🛠️ When I Work With Data & Business, I Rely On
+## Getting started
+1. Run `sql/01_create_table.sql` in MySQL Workbench.
+2. Refresh the schema list. Right-click the `retail_sales` table and choose Table Data Import Wizard. Select `data/retail_sales.csv`, choose the existing table and map the matching columns. Import only once.
+3. Run `sql/04_validation.sql` and compare the results below.
+4. Try the questions in `sql/02_business_questions.md` before checking `sql/03_analysis.sql`.
+5. Follow `powerbi/dashboard_guide.md` to create the dashboard.
 
-### 📊 Data Analytics & Programming
+## Expected validation results
+| Metric | Value |
+|---|---:|
+| Transactions | 500 |
+| Unique sale IDs | 500 |
+| Total revenue (SEK) | 2,537,710 |
+| Total profit (SEK) | 784,750 |
+| Average transaction value (SEK) | 5,075.42 |
 
-<p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black"/>
-</p>
-
-### 🏗️ Data Engineering & Cloud
-
-<p>
-<img src="https://img.shields.io/badge/Snowflake-29B5E8?style=flat-square&logo=snowflake&logoColor=white"/>
-<img src="https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white"/>
-<img src="https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white"/>
-<img src="https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white"/>
-</p>
-
-### 💻 Development & Version Control
-
-<p>
-<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
-</p>
-
-### 💼 Business Analysis & Project Management
-
-<p>
-<img src="https://img.shields.io/badge/Business_Analysis-2878B8?style=flat-square"/>
-<img src="https://img.shields.io/badge/Agile-6B4DB8?style=flat-square"/>
-<img src="https://img.shields.io/badge/Scrum-21865B?style=flat-square"/>
-<img src="https://img.shields.io/badge/Requirements_Gathering-555555?style=flat-square"/>
-<img src="https://img.shields.io/badge/Process_Improvement-00897B?style=flat-square"/>
-</p>
-
----
-
-## 🚀 About Me
-
-- 📊 Interested in Data Analytics & Business Intelligence
-- 🏗️ Exploring Data Engineering and modern data platforms
-- 💼 Interested in Business Analysis and requirements gathering
-- 🔄 Passionate about Agile methodologies and Scrum
-- 🐍 Working with Python and SQL
-- 📈 Creating dashboards using Power BI
-- ❄️ Exploring Snowflake and dbt
-- ☁️ Exploring Microsoft Azure
-- 🔥 Learning Databricks and big data technologies
-- 🤝 Enjoy collaboration, problem-solving, and continuous improvement
-
----
-
-## 🚀 Portfolio Development Roadmap
-
-Building practical, end-to-end projects in Data Engineering, Data Analytics, Business Intelligence and Agile methodologies.
-
-| Project | Technologies | Status |
-|---|---|---|
-| ☁️ [Azure Databricks Customer Pipeline](https://github.com/sanianaz/azure-databricks-customer-pipeline) | Azure, Databricks, Python, PySpark | 🟢 Local pipeline implemented — cloud integration planned |
-| 📊 Retail Sales Data Analysis | MySQL, SQL | 🟡 In Progress |
-| 📈 Business Intelligence Dashboard | Power BI, MySQL | 🟡 Planned |
-| ❄️ Cloud Data Warehouse | Snowflake, SQL | 📅 Planned |
-| 🔄 Data Transformation Pipeline | dbt, Snowflake | 📅 Planned |
-| 💼 Business Requirements Analysis | Business Analysis, Process Modelling | 📅 Planned |
-| 🚀 Agile Project Management | Scrum, Agile | 📅 Planned |
-
-*Continuously developing my technical and analytical skills through hands-on projects and professional learning.*
-*More projects coming soon!*
-
----
-
-## 📊 My GitHub Statistics
-
-<p align="center">
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=sanianaz&show_icons=true&theme=tokyonight&hide_border=true"/>
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sanianaz&layout=compact&theme=tokyonight&hide_border=true"/>
-</p>
-
----
-
-## 🎯 Career Interests
-
-📊 Data Analyst | 🏗️ Data Engineer
-
-💼 Business Analyst | 🚀 Scrum Master
-
-I'm interested in opportunities where I can combine data, technology, business knowledge, and agile collaboration to create meaningful impact.
-
----
-
-## 🤝 Let's Connect!
-
-I'm always happy to connect with recruiters, professionals, and fellow data enthusiasts.
-
-<p>
-<a href="(https://www.linkedin.com/in/sania-n-554b2a21a/)">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-</p>
-
----
-
-### ✨ Turning Data Into Insights, Ideas Into Solutions!
-
-**Thanks for visiting my profile! 🚀**
+## Status
+Starter dataset and SQL scripts prepared. SQL execution in MySQL and Power BI dashboard creation are still to be completed by the learner. The dataset was generated for practice with AI assistance.
